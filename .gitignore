@@ -1,0 +1,24 @@
+# Abhängigkeiten
+node_modules/
+
+# Build-Ausgabe (wird mit "npm run build" im Client erzeugt)
+server/site/
+client/dist/
+client/dev-dist/
+
+# Laufzeitdaten des Servers (Seed-Daten liegen in server/data/notes.seed.json)
+server/data/notes.json
+
+# Umgebungsvariablen
+.env
+.env.*
+!.env.example
+
+# Logs und Systemdateien
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
