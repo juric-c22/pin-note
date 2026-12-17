@@ -1,0 +1,24 @@
+// Globale Styles für PinNote
+:root {
+  --pn-label: #1d1d1f;
+  --pn-secondary-label: #6e6e73;
+  --pn-separator: #e5e5ea;
+  --pn-grouped-bg: #f2f2f7;
+}
+
+body {
+  background: var(--pn-grouped-bg);
+  color: var(--pn-label);
+  -webkit-font-smoothing: antialiased;
+}
+
+.text-secondary-label {
+  color: var(--pn-secondary-label);
+}
+
+// Inhalt nicht endlos breit ziehen (gute Nutzung des Displays im Querformat)
+.pn-page {
+  width: 100%;
+  max-width: 1080px;
+  margin: 0 auto;
+}

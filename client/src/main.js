@@ -1,0 +1,24 @@
+import { createApp } from 'vue';
+import { createPinia } from 'pinia';
+import { Quasar, Notify } from 'quasar';
+import quasarLang from 'quasar/lang/de-DE';
+
+// Schriften selbst gehostet, damit sie von Workbox gecacht werden (offline verfügbar)
+import '@fontsource-variable/inter';
+import '@quasar/extras/material-icons/material-icons.css';
+import 'quasar/src/css/index.sass';
+import './css/app.scss';
+
+import App from './App.vue';
+import router from './router';
+
+const app = createApp(App);
+
+app.use(Quasar, {
+  plugins: { Notify },
+  lang: quasarLang,
+});
+app.use(createPinia());
+app.use(router);
+
+app.mount('#app');
