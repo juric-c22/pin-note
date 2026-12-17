@@ -1,0 +1,167 @@
+[
+  {
+    "id": "3f2a9c1e-7b4d-4e8a-9c21-5d6e7f8a9b01",
+    "title": "Vorlesung Webentwicklung – Service Worker",
+    "content": "Tafelbild aus der Vorlesung:\n\n- Lifecycle: **install → activate → fetch**\n- Cache First für statische Dateien, Network First für die API\n- `skipWaiting()` + `clients.claim()` für sofortige Updates\n\nLernen in der [[Bibliothek – Lernplatz & Spind]].",
+    "tags": [
+      "uni",
+      "pwa"
+    ],
+    "source": "camera",
+    "location": {
+      "lat": 48.19897,
+      "lng": 16.36986,
+      "accuracy": 18,
+      "altitude": 179,
+      "address": "Karlsplatz 13, 1040 Wien (TU Wien)",
+      "radius": 100,
+      "capturedAt": "2026-11-24T10:12:41+01:00"
+    },
+    "attachments": [
+      {
+        "id": "a1-whiteboard",
+        "type": "image",
+        "mimeType": "image/jpeg",
+        "fileName": "whiteboard-2026-11-24.jpg",
+        "width": 640,
+        "height": 480,
+        "sizeBytes": 28898,
+        "capturedAt": "2026-11-24T10:12:41+01:00",
+        "ocr": {
+          "engine": "tesseract.js",
+          "lang": "deu",
+          "confidence": 0.81,
+          "text": "Service Worker Lifecycle\ninstall -> activate -> fetch\nCache First -> statische Dateien\nNetwork First -> API (GET)\nskipWaiting() + clients.claim()"
+        },
+        "url": "/uploads/a1-whiteboard.jpg"
+      }
+    ],
+    "dictation": null,
+    "links": [
+      "e9f0a1b2-c3d4-4e5f-9a6b-7c8d9e0f1a04"
+    ],
+    "createdAt": "2026-11-24T10:12:41+01:00",
+    "updatedAt": "2026-11-24T10:20:05+01:00",
+    "syncStatus": "synced"
+  },
+  {
+    "id": "8b1c4d2e-3f5a-4b6c-8d7e-9f0a1b2c3d02",
+    "title": "Baumarkt – Dübel fürs Regal",
+    "content": "Richtige Dübel stehen in **Regal 14 B**: Nylon, 6 mm, 50 Stück um 4,99 €.\nNächstes Mal gleich 2 Packungen nehmen.",
+    "tags": [
+      "einkauf",
+      "wohnung"
+    ],
+    "source": "camera",
+    "location": {
+      "lat": 48.17062,
+      "lng": 16.41987,
+      "accuracy": 24.5,
+      "altitude": 165,
+      "address": "Simmeringer Hauptstraße, 1110 Wien (Baumarkt)",
+      "radius": 150,
+      "capturedAt": "2026-11-28T15:47:09+01:00"
+    },
+    "attachments": [
+      {
+        "id": "a2-regal",
+        "type": "image",
+        "mimeType": "image/jpeg",
+        "fileName": "regal-2026-11-28.jpg",
+        "width": 640,
+        "height": 480,
+        "sizeBytes": 19737,
+        "capturedAt": "2026-11-28T15:47:09+01:00",
+        "ocr": {
+          "engine": "tesseract.js",
+          "lang": "deu",
+          "confidence": 0.88,
+          "text": "REGAL 14 B\nDübel 6 mm, Nylon\n50 Stück\n4,99 €"
+        },
+        "url": "/uploads/a2-regal.jpg"
+      }
+    ],
+    "dictation": null,
+    "links": [],
+    "createdAt": "2026-11-28T15:47:09+01:00",
+    "updatedAt": "2026-11-28T15:47:09+01:00",
+    "syncStatus": "synced"
+  },
+  {
+    "id": "c5d6e7f8-9a0b-4c1d-8e2f-3a4b5c6d7e03",
+    "title": "Idee: Notizen in der Nähe",
+    "content": "Wenn ich die App an einem Ort öffne, sollen zuerst die Notizen in der Nähe angezeigt werden, sortiert nach Entfernung. Dazu ein Hinweis-Banner mit der Anzahl. Siehe auch [[Vorlesung Webentwicklung – Service Worker]].",
+    "tags": [
+      "idee",
+      "pwa"
+    ],
+    "source": "voice",
+    "location": {
+      "lat": 48.20459,
+      "lng": 16.37968,
+      "accuracy": 9,
+      "altitude": 168,
+      "address": "Stadtpark, 1010 Wien",
+      "radius": 200,
+      "capturedAt": "2026-12-02T12:31:55+01:00"
+    },
+    "attachments": [],
+    "dictation": {
+      "api": "Web Speech API (SpeechRecognition)",
+      "lang": "de-AT",
+      "confidence": 0.92,
+      "durationSec": 14.6,
+      "recordedAt": "2026-12-02T12:31:55+01:00",
+      "transcript": "wenn ich die App an einem Ort öffne sollen zuerst die Notizen in der Nähe angezeigt werden sortiert nach Entfernung dazu ein Hinweis Banner mit der Anzahl"
+    },
+    "links": [
+      "3f2a9c1e-7b4d-4e8a-9c21-5d6e7f8a9b01"
+    ],
+    "createdAt": "2026-12-02T12:31:55+01:00",
+    "updatedAt": "2026-12-02T12:35:10+01:00",
+    "syncStatus": "synced"
+  },
+  {
+    "id": "e9f0a1b2-c3d4-4e5f-9a6b-7c8d9e0f1a04",
+    "title": "Bibliothek – Lernplatz & Spind",
+    "content": "Ruhige Lernplätze im 3. Stock, Fensterseite.\nMein Spind: **Nr. 112** (Schlüssel an der Info abholen).\nGäste-WLAN: `buecherei-gast`",
+    "tags": [
+      "uni",
+      "lernen"
+    ],
+    "source": "camera",
+    "location": {
+      "lat": 48.20051,
+      "lng": 16.33932,
+      "accuracy": 32,
+      "altitude": 190,
+      "address": "Urban-Loritz-Platz 2a, 1070 Wien (Hauptbücherei)",
+      "radius": 80,
+      "capturedAt": "2026-12-06T09:05:22+01:00"
+    },
+    "attachments": [
+      {
+        "id": "a4-spind",
+        "type": "image",
+        "mimeType": "image/jpeg",
+        "fileName": "spind-2026-12-06.jpg",
+        "width": 640,
+        "height": 480,
+        "sizeBytes": 14964,
+        "capturedAt": "2026-12-06T09:05:22+01:00",
+        "ocr": {
+          "engine": "tesseract.js",
+          "lang": "deu",
+          "confidence": 0.95,
+          "text": "112"
+        },
+        "url": "/uploads/a4-spind.jpg"
+      }
+    ],
+    "dictation": null,
+    "links": [],
+    "createdAt": "2026-12-06T09:05:22+01:00",
+    "updatedAt": "2026-12-06T09:05:22+01:00",
+    "syncStatus": "pending"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "name": "pin-note-server",
+  "version": "0.1.0",
+  "description": "REST-Server für die PWA PinNote",
+  "type": "module",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node ./src/app.js",
+    "dev": "node --watch ./src/app.js",
+    "reset-data": "node ./src/api/model/reset.js"
+  },
+  "author": "Christian Juric",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "morgan": "^1.10.0"
+  }
+}
