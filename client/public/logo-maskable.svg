@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  PinNote – Logo-Variante für "maskable" Icons (Android) und das Apple-Touch-Icon.
+  Unterschied zu logo.svg: Hintergrund ohne abgerundete Ecken (randlos),
+  Inhalt auf 82 % verkleinert, damit er in der Safe Zone (Kreis mit 80 % Durchmesser) liegt.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <title>PinNote Logo (maskable)</title>
+  <defs>
+    <linearGradient id="bg-gradient" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5AC8FA"/>
+      <stop offset="1" stop-color="#007AFF"/>
+    </linearGradient>
+    <filter id="pin-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#00337A" flood-opacity="0.30"/>
+    </filter>
+  </defs>
+
+  <rect id="background" x="0" y="0" width="1024" height="1024" fill="url(#bg-gradient)"/>
+
+  <g id="content" transform="translate(512 512) scale(0.82) translate(-512 -512)">
+    <g id="note-lines" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="40" stroke-linecap="round">
+      <line x1="232" y1="692" x2="792" y2="692"/>
+      <line x1="232" y1="772" x2="712" y2="772"/>
+      <line x1="232" y1="852" x2="592" y2="852"/>
+    </g>
+    <g id="pin" filter="url(#pin-shadow)">
+      <path id="pin-body" fill="#FFFFFF" d="M 512 602 L 382.1 377 A 150 150 0 1 1 641.9 377 Z"/>
+      <circle id="pin-dot" cx="512" cy="302" r="63" fill="#FF3B30"/>
+    </g>
+  </g>
+</svg>
